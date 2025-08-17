@@ -1,0 +1,248 @@
+*{
+    margin:0 ;
+    padding:0 ;
+    box-sizing:border-box;
+}
+body{
+    position: relative;
+}
+/* /////// */
+header{
+    top: 0;
+    width: 100%;
+    height: 73px;
+    overflow: auto;
+}
+header img{
+    float: left;
+    margin: 10px 50px;
+}
+header ul{
+    float: right;
+    list-style:none ;
+    display: flex;
+    margin: 25px 50px;
+}
+header a{
+    margin-right: 30px;
+    text-decoration: none;
+    color: black;
+    font-size: large;
+}
+header i{
+    color: rgb(193, 154, 131);
+}
+/* /////////////////// */
+.section1{
+    background-image: url(https://websitedemos.net/furniture-shop-04/wp-content/uploads/sites/1116/2022/07/hero-01.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    width: 100%;
+    height: 100vh;
+    overflow: auto;
+}
+.section1 .content{
+    float: left;
+    margin: 100px 20px;
+}
+.section1 .content h1{
+    font-size: 56px;
+    line-height: 90px;
+    font-weight: bolder;
+}
+.section1 .content button{
+     width: 120px;
+    height: 50px;
+    border: none;
+    color: white;
+    background-color: black;
+}
+.section1 .btn{
+    float: right;
+    position: fixed;
+    top:50%;
+    right: 0;
+}
+.section1 .btn button{
+    display: block;
+    width: 120px;
+    height: 50px;
+    border: none;
+    color: rgb(193, 154, 131);
+    background-color: white;
+    border: 1px solid rgb(193, 154, 131);
+    border-radius: 3px;
+}
+.section1 i{
+    margin-right: 5px;
+}
+.section1 .btn button.btn1{
+    background-color: rgb(193, 154, 131);
+    margin-bottom: 20px;
+    color: white;
+}
+/* ///////////////// */
+.section2{
+    width: 100%;
+    height: 100vh;
+    padding: 90px 60px;
+    overflow: auto;
+}
+.section2 .content2{
+    width: 40%;
+    word-wrap: break-word;
+    float: left;
+    margin-top: 70px;
+    font-size: x-large;
+}
+.section2 .content2 button{
+     display: block;
+    width: 120px;
+    height: 50px;
+    border: none;
+    color: white;
+    background-color: black;
+}
+.section2 .img2{
+    width: 60%;
+    float: right;
+}
+/* /////////////// */
+.section3{
+}
+ .title3{
+    text-align: center;
+}
+.title3 h2{
+     font-size: xx-large;
+    text-align: center;
+}
+.title3 p{
+    color: rgb(77, 77, 77);
+}
+ .title3 .mark{
+    width: 60px ;
+    height: 1.5px;
+    background-color:rgb(193, 154, 131) ;
+    margin: auto;
+
+}
+.section3 .about3{
+    overflow: auto;
+    width: 90%;
+    margin:50px auto;
+}
+.section3 .about3 div{
+    width: 20%;
+    word-wrap: break-word;
+    float: left;
+    text-align: center;
+    font-size: large;
+}
+.section3 .about3 div#m3{
+    margin:0 55px;
+}
+.section3 .about3 i{
+    color:rgb(193, 154, 131) ;
+}
+.section3 .about3 p{
+    color:rgb(77, 77, 77) ;
+}
+/* ////////////////////////// */
+.section4{
+
+}
+.section4 .items4{
+    overflow: auto;
+    width: 90%;
+    margin:50px auto;
+}
+.section4 .items4 .item{
+    float: left;
+    width: 28%;
+    height: 75vh;
+    background-color: #f1f3f2;
+    border-radius: 3px;
+    text-align: center;
+}
+.section4 .items4 .item p{
+    text-align: center;
+    padding: 4px;
+    width: 50px;
+    height: 25px;
+    margin: 15px ;
+    color:rgb(113, 113, 113) ;
+    background-color: white;
+    border-radius: 30px;
+}
+.section4 .items4 .item h5{
+    color:rgb(113, 113, 113) ;
+
+}
+.section4 .items4 .item h3{
+    font-size: x-large;
+}
+/* ////////////////////// */
+.section5{
+    width: 90%;
+    margin: auto;
+    overflow: auto;
+
+}
+.section5 .img5{
+    width: 45%;
+    height: 100vh;
+    float: left;
+    margin-top: 60px;
+}
+.section5 .inputs5{
+    width: 45%;
+    color: rgb(193, 154, 131);
+    font-size: x-large;
+    float: right;
+}
+.section5 .inputs5 input[type="text"]{
+    width: 47%;
+    height: 40px;
+    margin-right: 10px;
+}
+.section5 input[type="email"] {
+    display: block;
+    margin-top: 20px;
+    width: 98%;
+    height: 40px;
+}
+.section5 textarea{
+    margin: 20px 0;
+    width: 98%;
+    height: 200px;
+}
+.section5 input[type="submit"]{
+     width: 120px;
+    height: 50px;
+    border: none;
+    color: white;
+    background-color: black;
+    border-radius: 3px;
+}
+/* //////////////////////// */
+footer{
+    overflow: auto;
+    height: 114px;
+    background-color: #f1f3f2;
+    padding: 40px 30px;
+}
+footer p{
+    float: left;
+    color: rgb(77, 77, 77);
+}
+footer div{
+    float: right;
+}
+footer div i{
+    font-size: large;
+    color: black;
+    margin-right: 20px;
+}
